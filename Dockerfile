@@ -6,7 +6,7 @@
 # reviewed today. Dependabot bumps the digest with the tag; update both
 # together or the comment lies.
 # python:3.12-slim
-FROM python@sha256:46837ed3105db0029b6d656816185c6258e3b39690532fb782428e0a5fd76182 AS builder
+FROM python@sha256:e4bc83a3314d078d651f06c8440e9a03ba892ee2f6577437f174abd8731fb343 AS builder
 WORKDIR /opt/spire
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
@@ -19,7 +19,7 @@ RUN pip install --no-cache-dir --prefix=/install -r /tmp/requirements-dataset.tx
 
 
 # python:3.12-slim
-FROM python@sha256:46837ed3105db0029b6d656816185c6258e3b39690532fb782428e0a5fd76182
+FROM python@sha256:e4bc83a3314d078d651f06c8440e9a03ba892ee2f6577437f174abd8731fb343
 WORKDIR /opt/spire
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
