@@ -1,5 +1,14 @@
 # SPIRE
 
+[![CI](https://github.com/jeranaias/spire/actions/workflows/ci.yml/badge.svg)](https://github.com/jeranaias/spire/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/jeranaias/spire/actions/workflows/codeql.yml/badge.svg)](https://github.com/jeranaias/spire/actions/workflows/codeql.yml)
+[![Supply Chain](https://github.com/jeranaias/spire/actions/workflows/supply-chain.yml/badge.svg)](https://github.com/jeranaias/spire/actions/workflows/supply-chain.yml)
+![TRL 4 Prototype](https://img.shields.io/badge/status-TRL%204%20prototype-orange)
+
+<p align="center">
+  <img src="screenshots/02-decision-bridge.jpg" alt="SPIRE Decision Bridge view on synthetic pilot data" width="900">
+</p>
+
 **Contested Logistics Operating System** — Marine Made.
 Sanitization, Prediction, Intelligence, Readiness Engine.
 Local Intelligence · No Cloud · Runs Disconnected
