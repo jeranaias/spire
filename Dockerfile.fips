@@ -20,7 +20,7 @@
 #   docker build -f Dockerfile.fips -t spire-backend:fips .
 
 # registry.access.redhat.com/ubi9/python-312:latest
-FROM registry.access.redhat.com/ubi9/python-312@sha256:a5f3d4d9961a28419b972b73340807cd32758d2cfc90b5d32aa48c9f8eec8e36
+FROM registry.access.redhat.com/ubi9/python-312@sha256:9c7e6a5e42dd72a44fd29b143323507c53384488ec320d6414fefef4deb01b9c
 
 USER 0
 WORKDIR /opt/spire
